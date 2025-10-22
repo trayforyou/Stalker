@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\UnityRepository\\Stalker\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1092331-8FB9-D0F8-1F75-77DC7CBEEB0A}|Assembly-CSharp.csproj|d:\\unityrepository\\stalker\\assets\\scripts\\bot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1092331-8FB9-D0F8-1F75-77DC7CBEEB0A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\bot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1092331-8FB9-D0F8-1F75-77DC7CBEEB0A}|Assembly-CSharp.csproj|d:\\unityrepository\\stalker\\assets\\scripts\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1092331-8FB9-D0F8-1F75-77DC7CBEEB0A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 121,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Bot.cs",
+              "DocumentMoniker": "D:\\UnityRepository\\Stalker\\Assets\\Scripts\\Bot.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Bot.cs",
+              "ToolTip": "D:\\UnityRepository\\Stalker\\Assets\\Scripts\\Bot.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Bot.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T01:57:31.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Player.cs",
+              "DocumentMoniker": "D:\\UnityRepository\\Stalker\\Assets\\Scripts\\Player.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player.cs",
+              "ToolTip": "D:\\UnityRepository\\Stalker\\Assets\\Scripts\\Player.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T12:59:02.503Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
